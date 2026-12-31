@@ -1,0 +1,40 @@
+name: pakistani_kitchen_chef
+description: "An AI-powered Pakistani Kitchen Recipe Generator built with Flutter and the Gemini Free API."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Used to send HTTP POST requests to the Gemini REST API
+  http: ^1.6.0
+  # Used to save favorite recipes offline on the phone
+  shared_preferences: ^2.5.3
+  # Used to safely load GEMINI_API_KEY from the .env file
+  flutter_dotenv: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  remove_alpha_ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#FDF3E1"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  adaptive_icon_foreground_inset: 20
+
+flutter:
+  uses-material-design: true
+
+  # Register .env so flutter_dotenv can read it at app startup
+  assets:
+    - .env
