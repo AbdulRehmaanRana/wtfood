@@ -10,7 +10,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   // Load GEMINI_API_KEY from the local .env file before starting the app.
-  // isOptional: true prevents crashing if a student has not filled .env yet.
+  // isOptional: true prevents crashing on startup if .env is not configured yet.
   try {
     await dotenv.load(fileName: '.env', isOptional: true);
   } catch (_) {

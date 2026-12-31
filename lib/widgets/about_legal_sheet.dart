@@ -5,7 +5,7 @@ import '../models/recipe.dart';
 import 'truck_art_strip.dart';
 
 /// Truck-Art styled modal bottom sheet displaying:
-/// 1. About WTFood (version & editable student project credit)
+/// 1. About WTFood (version & side-project blurb)
 /// 2. Privacy Policy (no personal data collected; local-only saved recipes)
 /// 3. Terms of Service & AI Cooking Disclaimer (allergies & food safety)
 /// 4. Data Deletion Option ("Delete All Saved Recipes" with confirmation)
@@ -13,9 +13,9 @@ class AboutLegalSheet extends StatelessWidget {
   static const String appName = 'WTFood';
   static const String appVersion = '1.0.0';
 
-  /// Editable project credit line for a 10th-grade Computer Science viva.
+  /// Playful side-project blurb shown in the About WTFood card.
   static const String projectCredit =
-      '10th Grade Computer Science Project — Built with Flutter & Gemini API';
+      'WTFood v1.0.0 — A fun side project built with Flutter, Dart & Gemini AI to answer the daily question: Aaj kya pakayein?';
 
   final VoidCallback? onRecipesCleared;
 

@@ -337,6 +337,10 @@ void main() {
         expect(find.byType(AboutLegalSheet), findsOneWidget);
         expect(find.text('About & Privacy'), findsOneWidget);
         expect(find.text('About WTFood'), findsOneWidget);
+        expect(
+          find.textContaining('A fun side project built with Flutter'),
+          findsOneWidget,
+        );
         expect(find.text('Privacy Policy'), findsOneWidget);
 
         final sheetScrollable = find.descendant(

@@ -1,5 +1,5 @@
 name: pakistani_kitchen_chef
-description: "An AI-powered Pakistani Kitchen Recipe Generator built with Flutter and the Gemini Free API."
+description: "A fun AI-powered Pakistani kitchen recipe generator built with Flutter & Gemini API."
 publish_to: 'none'
 version: 1.0.0+1
 
